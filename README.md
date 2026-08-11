@@ -169,4 +169,4 @@ examples/locality/   O/A/B for the paper's Figure 3 spurious conflict
 
 ## License
 
-MIT — see `LICENSE`.
+Apache License 2.0 — see `LICENSE`. Copyright 2026 Marc John Brooker.
